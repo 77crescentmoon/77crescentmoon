@@ -1,5 +1,5 @@
 <p align="center">
-<img width="453" height="677" alt="image" src="https://github.com/user-attachments/assets/10d02f64-54ed-48a5-a4c9-fa9d223ec90d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/10d02f64-54ed-48a5-a4c9-fa9d223ec90d" />
 </p>
 <p align="center">
 hi i'd like to take a moment to appreciate one of my biggest kins jason dean (j.d.) from heathers (ONLY THE MUSICAL) hello he is me i am him 
