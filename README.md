@@ -1,9 +1,23 @@
 <p align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/625c4ac0-ea7d-436f-b99a-c2f88975af35" /> <img width="388" alt="image" src="https://github.com/user-attachments/assets/ab0936fc-c57e-4b92-b99c-024904768c8d" />
+</p>
+<p align="center">
+	bro i highkey dgaf 🫩 people when mentally ill people act mentally ill:
+</p>
+<p align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7acad83d-92fc-4dd3-b754-aa96fe8c57db" />
+</p>
+
+***
+
+<p align="center">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/10d02f64-54ed-48a5-a4c9-fa9d223ec90d" />
 </p>
 <p align="center">
 hi i'd like to take a moment to appreciate one of my biggest kins jason dean (j.d.) from heathers the musical hello he is me i am him 
 </p>
+
+***
 
 
 <p align="center">
