@@ -1,5 +1,5 @@
 <p align="center">
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/625c4ac0-ea7d-436f-b99a-c2f88975af35" /> <img width="388" alt="image" src="https://github.com/user-attachments/assets/ab0936fc-c57e-4b92-b99c-024904768c8d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ab0936fc-c57e-4b92-b99c-024904768c8d" />
 </p>
 <p align="center">
 	bro i highkey dgaf 🫩 people when mentally ill people act mentally ill:
