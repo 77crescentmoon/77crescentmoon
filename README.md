@@ -1,3 +1,8 @@
+
+# [DOCUMENT ON DANTE VOMIT EMOJI](https://docs.google.com/document/d/1V4Y1bbR-I-TsNLr3RiN4nP9LyjJ1MSNyGm7nMlYaKgE/edit?tab=t.0)
+
+
+
 <p align="center">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/ab0936fc-c57e-4b92-b99c-024904768c8d" />
 </p>
