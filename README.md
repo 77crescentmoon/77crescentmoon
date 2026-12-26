@@ -16,7 +16,7 @@
 ###
 
 <div align="center">
-<a href="https://parrot-x2.atabook.org/">新book </a>ㅤ ㅤㅤ>ᴗ< ㅤ ㅤ <a href="https://77crescentmoon.straw.page/">strawpage </a>
+<a href="">新book </a>ㅤ ㅤㅤ>ᴗ< ㅤ ㅤ <a href="https://77crescentmoon.straw.page/">strawpage </a>
 </div
 
 ###
