@@ -41,9 +41,9 @@
   <summary>CLICK ME FOR FANART OF MY SONA!!</summary>
   <br>
   
-  <img width="400" alt="image" src="https://github.com/user-attachments/assets/5dcd8c2a-130f-42ef-ad9e-897d55f20233" /> <img width="250" alt="image" src="https://github.com/user-attachments/assets/f0ddb1c4-4bac-4bf7-9856-75b3c88e6ceb" /> <img width="125" alt="image" src="https://github.com/user-attachments/assets/51334c6e-c487-4eb7-838f-f6e27c86be08" /> <img width="200" alt="image" src="https://github.com/user-attachments/assets/f61307b8-fba4-4e43-8f37-374cfcad3599" /> <img width="300" alt="image" src="https://file.garden/akZ4S9wRbxyqyJr5/Untitled592_20261215223421.webp"  /> <img width="300" src="https://file.garden/akZ4S9wRbxyqyJr5/ok.webp" /> <img width="290" src="https://file.garden/akZ4S9wRbxyqyJr5/image1_1.webp" /> <img width="300" src="https://file.garden/akZ4S9wRbxyqyJr5/Untitled293_20261217142926-stroke-stroke.png" />
+  <img width="400" alt="image" src="https://github.com/user-attachments/assets/5dcd8c2a-130f-42ef-ad9e-897d55f20233" /> <img width="250" alt="image" src="https://github.com/user-attachments/assets/f0ddb1c4-4bac-4bf7-9856-75b3c88e6ceb" /> <img width="125" alt="image" src="https://github.com/user-attachments/assets/51334c6e-c487-4eb7-838f-f6e27c86be08" /> <img width="200" alt="image" src="https://github.com/user-attachments/assets/f61307b8-fba4-4e43-8f37-374cfcad3599" /> <img width="300" alt="image" src="https://file.garden/akZ4S9wRbxyqyJr5/Untitled592_20261215223421.webp"  /> <img width="300" src="https://file.garden/akZ4S9wRbxyqyJr5/ok.webp" /> <img width="290" src="https://file.garden/akZ4S9wRbxyqyJr5/image1_1.webp" /> <img width="300" src="https://file.garden/akZ4S9wRbxyqyJr5/Untitled293_20261217142926-stroke-stroke.png" /> <img width="300" src="https://file.garden/akZ4S9wRbxyqyJr5/matt67.png" />
 
-  CREDS (in order) : @schmyt , @h6xoi , @vraxyn , @inphernaldecay , @clockworkclover , @zapzoi , @maggotstuffed , @loserboyvamp
+  CREDS (in order) : @schmyt , @h6xoi , @vraxyn , @inphernaldecay , @clockworkclover , @zapzoi , @maggotstuffed , @loserboyvamp , @ayoooo_mate
   
 </details>
 </div>
